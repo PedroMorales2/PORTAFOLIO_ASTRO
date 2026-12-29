@@ -2,10 +2,10 @@
   "name": "pedro-morales-portfolio",
   "type": "module",
   "version": "2.0.0",
-  "description": "Portafolio de Pedro Morales — Ingeniero de Software (Full Stack, IA, Móvil)",
+  "description": "Portafolio de Pedro Morales \u2014 Ingeniero de Software (Full Stack, IA, M\u00f3vil)",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
+    "dev": "node init && astro dev",
+    "build": "node init && astro build",
     "preview": "astro preview",
     "check": "astro check",
     "astro": "astro"
